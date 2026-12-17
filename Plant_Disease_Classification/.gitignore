@@ -1,9 +1,28 @@
+# Virtual environments
 .venv/
+venv/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Jupyter checkpoints
 .ipynb_checkpoints/
 
+# Raw dataset
 data/
-models/
-outputs/
 
+# Model checkpoints
+models/*
+!models/resnet18_finetuned.pth
+
+# Evaluation outputs
+outputs/*
+!outputs/test_results.csv
+!outputs/all_model_predictions.csv
+
+# Environment variables
 .env
+
+# IDE settings
+.vscode/
